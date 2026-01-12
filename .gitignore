@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pytest_cache/
+
+# Virtual env (if any)
+.venv/
+venv/
+env/
+
+# Training outputs / checkpoints / logs
+checkpoints/
+results/
+viz/
+viz_autoencoder/
+
+# Common big file types (models, arrays, etc.)
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+
+# OS / editor stuff
+.DS_Store
+.idea/
+.vscode/
